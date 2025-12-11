@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&display=swap");
+
+body {
+  background: #1d0649;
+  font-family: "Geom", sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+  color: rgb(255, 255, 255);
+}
+
+
+.geom-font {
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+  background: #1c2333;
+  padding: 30px;
+  border-radius: 10px;
+  width: 500px;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px;
+}
+
+.form {
+  
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form input {
+  outline: solid #5456c7;
+  font-family: "Geom";
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+}
+
+#addBtn {
+  padding: 10px 15px;
+  background: #5456c7;
+  color: rgb(255, 253, 253);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#addBtn:hover {
+  background: #404198;
+}
+
+.filter-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-section label {
+  font-weight: 600;
+}
+
+#filterSelect {
+  padding: 8px 12px;
+  background: #334155;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#filterSelect:focus {
+  outline: 2px solid #6366f1;
+}
+
+.clear-all-btn {
+  padding: 8px 12px;
+  background: #ef4444;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.clear-all-btn:hover {
+  background: #dc2626;
+}
+
+.todo-table {
+  width: 500px;
+  border-collapse: collapse;
+}
+
+.todo-table th{
+  padding: 10px;
+  border-bottom: 3px solid white;
+}
+.todo-table td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #475569;
+}
+
+.status-done {
+  color: #22c55e;
+}
+
+.delete-btn {
+  padding: 5px 10px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+.empty {
+  text-align: center;
+  color: #94a3b8;
+}
